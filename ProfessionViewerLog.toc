@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: |cffffd700ProfessionViewerLog|r
 ## Notes: Suivi des métiers — par Soloup_ever. Données : ViewerLog.
 ## Author: Soloup_ever
@@ -34,8 +34,6 @@ core\Minimap.lua
 
 ## ── Widgets réutilisables ───────────────────────────
 ui\Bar.lua
-ui\Popup.lua
-ui\Dropdown.lua
 ui\ProfFilterPopup.lua
 ui\Discord.lua
 
