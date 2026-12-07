@@ -1,5 +1,10 @@
-[![](https://media.forgecdn.net/attachments/description/1491325/description_fb39ac77-2698-4c04-83ff-408d098f00a9.png)](https://discord.gg/2gfEKGAT46)  
-\-------------------------------------------------------------------------------------------------------------------------------
+<p align="center">
+  <a href="https://github.com/SoLoupever/ProfessionViewerLog"><img src="https://media.forgecdn.net/attachments/description/1742135/description_2718df9e-034a-489c-8b9e-f8883cd1116f.png" width="32%" alt="GitHub"></a>
+  <a href="https://www.curseforge.com/wow/addons/professionviewerlog"><img src="https://media.forgecdn.net/attachments/description/1742135/description_56f085fc-c5aa-4aca-8150-f66b2108aeb1.png" width="32%" alt="CurseForge"></a>
+  <a href="https://discord.gg/2gfEKGAT46"><img src="https://media.forgecdn.net/attachments/description/1742135/description_830091f6-2533-4712-b33a-916b1d50d66c.png" width="32%" alt="Discord"></a>
+</p>
+***
+
 
 ![](https://media.forgecdn.net/attachments/description/1491325/description_0e685169-2081-49ed-9a90-fc18b69bd805.png)
 
@@ -33,15 +38,10 @@ Cet addon vous permet de suivre facilement vos matériaux sur l'ensemble de vos 
 ### ![](https://media.forgecdn.net/attachments/description/1491325/description_02c874b7-b79e-47c3-95da-b4c51af7b7cb.png)
 
 *   Suivi des matériaux de métiers sur tous vos personnages
-    
 *   Consultation des ressources stockées dans les sacs et les banques
-    
 *   Visualisation rapide des ressources déjà disponibles avant de lancer un craft
-    
 *   Conçu pour faciliter le housing et le craft
-    
 *   Interface claire et simple
-    
 
 ### Pourquoi utiliser ProfessionViewerLog ?
 
