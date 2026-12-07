@@ -3,6 +3,7 @@
   <a href="https://www.curseforge.com/wow/addons/professionviewerlog"><img src="https://media.forgecdn.net/attachments/description/1742135/description_56f085fc-c5aa-4aca-8150-f66b2108aeb1.png" width="32%" alt="CurseForge"></a>
   <a href="https://discord.gg/2gfEKGAT46"><img src="https://media.forgecdn.net/attachments/description/1742135/description_830091f6-2533-4712-b33a-916b1d50d66c.png" width="32%" alt="Discord"></a>
 </p>
+
 ***
 
 
